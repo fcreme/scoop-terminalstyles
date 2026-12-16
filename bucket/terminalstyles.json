@@ -1,10 +1,10 @@
 {
-    "version": "0.11.0",
+    "version": "0.12.0",
     "description": "Theme your terminal from PowerShell, zsh or bash with live-previewed styles.",
     "homepage": "https://github.com/fcreme/TerminalStyles",
     "license": "MIT",
-    "url": "https://github.com/fcreme/TerminalStyles/releases/download/v0.11.0/TerminalStyles-0.11.0.zip",
-    "hash": "5e935110b289da5fa7c0f3a145f208c84c37ccec9ef7b586b1097b6bdcba2cea",
+    "url": "https://github.com/fcreme/TerminalStyles/releases/download/v0.12.0/TerminalStyles-0.12.0.zip",
+    "hash": "0f62016ab3c9e80035e4dd06e56fa6b224ac1c5fa6e6c5c2592a35e54887d6f4",
     "psmodule": {
         "name": "TerminalStyles"
     },
